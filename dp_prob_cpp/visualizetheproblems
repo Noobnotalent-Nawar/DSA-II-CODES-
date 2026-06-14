@@ -1,0 +1,61 @@
+Climbing Stairs
+Unique Paths
+    -> Count Ways DP
+
+--------------------------------
+
+Minimum Cost Climbing Stairs
+Minimum Path Sum
+Minimum Cost Tickets
+Coin Change I(repeat)
+    -> Min DP
+
+--------------------------------
+
+House Robber
+Maximum Non Adjacent Sum
+Cut Into Segments
+0/1 Knapsack
+Problem 10
+    -> Take / Not Take DP
+
+--------------------------------
+
+Coin Change I
+Coin Change II
+    -> Unbounded Knapsack Family
+
+--------------------------------
+
+Best Time to Buy Sell Stock
+    -> Stock State DP
+
+
+
+
+
+
+    main:
+
+    How many ways?
+    -> +
+
+      How many ways?
+    -> +
+
+Minimum?
+    -> min()
+
+Maximum?
+    -> max()
+
+Take or Skip?
+    -> max(take, notTake)
+
+Unlimited Coin?
+    -> dp[j-coin]
+
+Grid?
+    -> top + left
+       or
+       value + min(top,left)
